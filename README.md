@@ -1,5 +1,11 @@
 # Poet's Studio
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-poets-studio — Rhyme, metre and fixed forms, fully offline — a poetry workshop that measures what you wrote, with 124,085 words bundled." width="100%">
+</p>
+<!-- visual:end -->
+
 ![live](docs/assets/badge-live.svg)
 ![tests](docs/assets/badge-tests.svg)
 ![licence](docs/assets/badge-licence.svg)
